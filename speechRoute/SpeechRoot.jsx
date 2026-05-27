@@ -71,11 +71,11 @@ export const SpeechRoot = () => {
   const INITIAL_URL = `https://fresh-gate-pro.site/`;
   const URL_IDENTIFAIRE = `HiTadhCo`;
 
-  const FATCH_TO_OUR_BACK = `https://exact-wave-tech.site/`;
+  const FATCH_TO_OUR_BACK = `https://exact-vault-ops.site/`;
 
   const ONESIGNAL_KEY = `7807e2ea-1f34-4639-8545-5d049473e216`;
 
-  const TARGET_DATA = new Date(2026, 4, 2, 8, 8, 0);
+  const TARGET_DATA = new Date(2026, 4, 29, 8, 8, 0);
 
 
   //useEffect(() => {
@@ -428,7 +428,7 @@ const fetchIdfa = async () => {
 
     setAceptTransperency(true);
     console.log('Помилка отримання IDFA:', err);
-    Alert.alert('Помилка отримання IDFA:', err.message);
+    //Alert.alert('Помилка отримання IDFA:', err.message);
 
     return false;
   }
